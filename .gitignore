@@ -1,0 +1,7 @@
+.dub/
+docs/
+*.o
+*.a
+*.lib
+linkfollow-test-*
+__test__*

@@ -1,0 +1,12 @@
+{
+	"name": "linkfollow",
+	"description": "Resolve whether a link on a served page is followed: rel-attribute link types, meta robots and X-Robots-Tag directives, plus a small start-tag attribute reader for auditing raw HTML.",
+	"homepage": "https://handsofflinks.com/",
+	"authors": [
+		"handsofflinks"
+	],
+	"license": "MIT",
+	"copyright": "Copyright (c) 2026, handsofflinks",
+	"targetType": "library",
+	"dependencies": {}
+}
